@@ -78,6 +78,6 @@ These projects were completed as part of the **CodeAlpha Python Programming Inte
 
 ## 👩‍💻 Author
 
-**Kuldeep Srivastava*
+**Prakhar Agarwal*
 
 Thank you for visiting this repository!
